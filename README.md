@@ -1,0 +1,2 @@
+# FSCNET
+python basicsr/train.py -opt options/FSCNet_SISR/train_SISR_ClassicDIV2K_Large_90C6G4B_FSCNet_SRx2_scratch_img_size_48_lr5e_4.yml
